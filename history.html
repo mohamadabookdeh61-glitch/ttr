@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>History</title>
+  <link rel="stylesheet" href="style.css">
+ <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .gallery-section {
+      background-color: #f3f8fc; /* لون هادئ */
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      justify-content: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .image-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .image-box:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+    }
+
+    .caption-text {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #444;
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .image-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+  
+    <a href="location.html">Location</a>
+    
+  </nav>
+  <div class="gallery-section">
+    <h2>Special Moments</h2>
+    <div class="image-grid">
+      <div class="image-box">
+        <img src="OLA-1.jpg" alt="Image 1">
+      </div>
+      <div class="image-box">
+        <img src="OLA-3.jpg" alt="Image 2">
+      </div>
+      <div class="image-box">
+        <img src="OLA-7.jpg" alt="Image 3">
+      </div>
+      <div class="image-box">
+        <img src="OLA-6.jpeg" alt="Image 4">
+      </div>
+    </div>
+    <p class="caption-text">
+      The Outreach & Leadership Academy (OLA) is housed in the 18th-century Dar Ali Hammoud Palace in Saida’s Historic District, later turned into the Aisha Heritage School. The school site, abandoned since the 1950s and used as a hub of drug trafficking during the civil war, was restored by the Hariri Foundation for Sustainable Human Development to become an educational hub that contributes to the community’s social transformation.
+In 2015 as a beacon of civic engagement and social responsibility upon the strategic partnership agreement between the Hariri Foundation for Sustainable Human Development and the Lebanese American University.
+    </p>
+  </div>
+    <footer>
+    <p>&copy; 2025 Ola center.
+</p>
+  </footer>
+</body>
+</html>
+

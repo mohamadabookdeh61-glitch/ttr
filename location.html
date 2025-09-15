@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Location</title>
+  <link rel="stylesheet" href="style.css">
+   <style>
+    /* أول DIV */
+    .gallery-section {
+      background-color: #f0f8ff; /* لون فاتح */
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .caption {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* ثاني DIV */
+    .link-section {
+      background-image: url('visit-saida-en-map-2021-673x1024-1.png'); /* بدّلها بالصورة يلي بدك ياها */
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .link-section::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.4); /* تغطية خفيفة عالصورة */
+    }
+
+    .link-section-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .link-section a {
+      color: #ffffff;
+      font-size: 22px;
+      background-color: #004080;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .link-section a:hover {
+      background-color: #0059b3;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="history.html">History</a>
+    
+    <a href="location.html">Location</a>
+   
+  </nav>
+  <div class="container">
+    <h1>Location</h1>
+    
+ <div class="gallery-section">
+    <h2>How to get there</h2>
+    <div class="gallery">
+      <div>
+        <img src="1.jpg" alt="Image 1">
+        <div class="caption">Taxi Station</div>
+      </div>
+      <div>
+        <img src="2.jpg" alt="Image 2">
+        <div class="caption">Saidon Van Station</div>
+      </div>
+      <div>
+        <img src="R.jpeg" alt="Image 3">
+        <div class="caption">Sawi Zantout Station 07/ 720763</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ ثاني DIV - خلفية صورة + رابط -->
+  <div class="link-section">
+    <div class="link-section-content">
+      <h2>Ready to explore more?</h2>
+      <a href="https://maps.app.goo.gl/dm1nSGpKhMP1GFDm7">Click Here</a>
+    </div>
+  </div>
+
+       <footer>
+    <p>&copy; 2025 Ola center.
+</p>
+  </footer>
+  </div>
+</body>
+</html>
